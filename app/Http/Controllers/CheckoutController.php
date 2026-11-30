@@ -44,7 +44,8 @@ class CheckoutController extends Controller
      */
     public function store(Request $request, CheckoutService $checkoutService)
     {
-        $cart = session('cart', []);
+        $cartKey = 'cart_' . Auth::id();
+        $cart = session($cartKey, []);
 
         if (empty($cart)) {
             return redirect()->route('cart.index')
@@ -65,7 +66,7 @@ class CheckoutController extends Controller
             return back()->with('error', $e->getMessage());
         }
 
-        session()->forget('cart');
+        session()->forget($cartKey);
 
         return redirect()->route('orders.index')
             ->with('success', 'Checkout berhasil');

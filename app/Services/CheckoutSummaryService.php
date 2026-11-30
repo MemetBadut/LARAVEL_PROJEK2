@@ -14,7 +14,7 @@ class CheckoutSummaryService
     public function summary(): CheckoutSummaryDTO
     {
         $user = Auth::user();
-        $cartItems = session('cart', []);
+        $cartItems = session('cart_'. $user->id, []);
 
         if (empty($cartItems)) {
             throw new \Exception('Keranjang kosong mpruy!');
