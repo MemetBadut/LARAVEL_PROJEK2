@@ -1,6 +1,6 @@
 <!-- resources/views/layouts/app.blade.php -->
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="overscroll-none">
 
 <head>
     <meta charset="UTF-8">
@@ -24,7 +24,7 @@
 
 <body class="bg-gray-50">
     <!-- Navbar -->
-    <nav class="bg-blue-600 text-white shadow-lg">
+    <nav class="bg-blue-600 text-white shadow-lg sticky top-0 z-50">
         <div class="container mx-auto px-4">
             <div class="flex justify-between items-center py-4">
                 <div class="group relative">
@@ -59,9 +59,9 @@
                                     Home
                                 </a>
                                 <span class="absolute top-full left-1/2 -translate-x-1/2 mt-2
-                                     bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
-                                     opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
-                                     transition-all duration-200 pointer-events-none z-50">
+                                             bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
+                                             opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
+                                             transition-all duration-200 pointer-events-none z-50">
                                     🏠 Halaman Utama
                                     <span
                                         class="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-gray-900 rotate-45"></span>
@@ -74,9 +74,9 @@
                                     Dashboard
                                 </a>
                                 <span class="absolute top-full left-1/2 -translate-x-1/2 mt-2
-                                     bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
-                                     opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
-                                     transition-all duration-200 pointer-events-none z-50">
+                                             bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
+                                             opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
+                                             transition-all duration-200 pointer-events-none z-50">
                                     📊 Dashboard Admin
                                     <span
                                         class="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-gray-900 rotate-45"></span>
@@ -89,9 +89,9 @@
                                     Kelola Produk
                                 </a>
                                 <span class="absolute top-full left-1/2 -translate-x-1/2 mt-2
-                                     bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
-                                     opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
-                                     transition-all duration-200 pointer-events-none z-50">
+                                             bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
+                                             opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
+                                             transition-all duration-200 pointer-events-none z-50">
                                     📦 Manajemen Produk
                                     <span
                                         class="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-gray-900 rotate-45"></span>
@@ -106,9 +106,9 @@
                                     Home
                                 </a>
                                 <span class="absolute top-full left-1/2 -translate-x-1/2 mt-2
-                                     bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
-                                     opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
-                                     transition-all duration-200 pointer-events-none z-50">
+                                             bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
+                                             opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
+                                             transition-all duration-200 pointer-events-none z-50">
                                     🏠 Beranda Vendor
                                     <span
                                         class="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-gray-900 rotate-45"></span>
@@ -126,8 +126,8 @@
                                     </svg>
                                 </a>
                                 <div class="absolute top-full left-1/2 -translate-x-1/2 mt-2
-                                    opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
-                                    transition-all duration-200 pointer-events-none z-50">
+                                            opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
+                                            transition-all duration-200 pointer-events-none z-50">
                                     <div
                                         class="bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap">
                                         🏪 Produk Vendor
@@ -172,9 +172,9 @@
                         <div class="group relative">
                             <a href="{{ route('login') }}" class="hover:text-blue-200 transition">Login</a>
                             <span class="absolute top-full left-1/2 -translate-x-1/2 mt-2
-                             bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
-                             opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
-                             transition-all duration-200 pointer-events-none z-50">
+                                 bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
+                                 opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
+                                 transition-all duration-200 pointer-events-none z-50">
                                 🔑 Masuk ke Akun
                                 <span
                                     class="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-gray-900 rotate-45"></span>
@@ -186,9 +186,9 @@
                             <a href="{{ route('register') }}"
                                 class="bg-white text-blue-600 px-4 py-2 rounded-lg hover:bg-blue-50 transition">Register</a>
                             <span class="absolute top-full left-1/2 -translate-x-1/2 mt-2
-                             bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
-                             opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
-                             transition-all duration-200 pointer-events-none z-50">
+                                 bg-gray-900 text-white text-xs font-medium px-3 py-1.5 rounded-md shadow-xl whitespace-nowrap
+                                 opacity-0 group-hover:opacity-100 scale-95 group-hover:scale-100
+                                 transition-all duration-200 pointer-events-none z-50">
                                 ✨ Daftar Akun Baru
                                 <span
                                     class="absolute -top-1 left-1/2 -translate-x-1/2 w-2 h-2 bg-gray-900 rotate-45"></span>
