@@ -27,8 +27,8 @@ class CartController extends Controller
      */
     public function addToCart(Request $request, Produk $produk)
     {
-        $cart = session()->get('cart', []);
-        // $cart['test'] = 'masuk';
+        $cartKey = 'cart_' . Auth::id();
+        $cart = session()->get($cartKey, []);
 
         $qty = max(1, (int) $request->quantity);
 
@@ -45,7 +45,7 @@ class CartController extends Controller
             ];
         }
 
-        session()->put('cart', $cart);
+        session()->put($cartKey, $cart);
 
         // dd(session()->get('cart'));
 
@@ -88,7 +88,8 @@ class CartController extends Controller
             'quantity' => 'required|integer|min:1|max:' . $produk->stok_produk,
         ]);
 
-        $cart = session()->get('cart', []);
+        $cartKey = 'cart_' . Auth::id();
+        $cart = session()->get($cartKey, []);
 
         //Ini kondiis kalau id produk nya nggak sesuai
         if(!isset($cart[$produk->id])){
@@ -96,7 +97,7 @@ class CartController extends Controller
         }
 
         $cart[$produk->id]['quantity'] = (int) $request->quantity;
-        session()->put('cart', $cart);
+        session()->put($cartKey, $cart);
 
         // if (isset($cart[$produk->id])) {
         //     $cart[$produk->id]['quantity'] = (int) $request->quantity;
@@ -111,11 +112,12 @@ class CartController extends Controller
      */
     public function removeFromCart(Produk $produk)
     {
-        $cart = session()->get('cart', []);
+        $cartKey = 'cart_' . Auth::id();
+        $cart = session()->get($cartKey, []);
 
         if (isset($cart[$produk->id])) {
             unset($cart[$produk->id]);
-            session()->put('cart', $cart);
+            session()->put($cartKey, $cart);
         }
 
         return redirect()->route('cart.index')
